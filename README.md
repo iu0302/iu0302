@@ -13,7 +13,9 @@
 
 ### 个人作品 · [rag-rank-diff](https://github.com/iu0302/rag-rank-diff)
 
-用三个 JSONL 文件离线对比两版检索结果，生成交互式报告。示例里，平均 Recall@2 从 **0.33** 升到 **0.83**。展开 `backup` 就能看到重复命中如何把 `storage` 从第 1 名挤到第 3 名。这样的退化也可以在 CI 中自动拦截。
+从 Dify 或 RAGFlow 批量采集排名，也可以离线对比保存的检索结果。用 ID 映射对齐同一篇文档，查看它在两个版本中的排名变化，并在 CI 中检查是否丢失关键文档。
+
+在模拟示例里，平均 Recall@2 从 **0.33** 升到 **0.83**。展开 `backup` 就能看到重复命中如何把 `storage` 从第 1 名挤到第 3 名。
 
 **[在线体验报告 ↗](https://iu0302.github.io/rag-rank-diff/)**　/　[中文指南](https://github.com/iu0302/rag-rank-diff/blob/main/README.zh-CN.md)　/　[下载版本](https://github.com/iu0302/rag-rank-diff/releases/latest)　/　[测试记录](https://github.com/iu0302/rag-rank-diff/actions/workflows/ci.yml)
 
