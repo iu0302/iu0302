@@ -3,6 +3,8 @@
 我在做 RAG 检索评测工具，关心一个具体问题：换了检索策略后，哪些问题再也找不到原来的参考文档？
 
 <p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" width="32" height="32" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/spring/spring-original.svg" alt="Spring" width="32" height="32" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" width="32" height="32" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" width="32" height="32" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" alt="HTML5" width="32" height="32" /> &nbsp;
@@ -13,7 +15,7 @@
 
 ### 个人作品 · [rag-rank-diff](https://github.com/iu0302/rag-rank-diff)
 
-从 Dify 或 RAGFlow 批量采集排名，也可以离线对比保存的检索结果。用 ID 映射对齐同一篇文档，查看它在两个版本中的排名变化，并在 CI 中检查是否丢失关键文档。
+用 [Java SDK](https://github.com/iu0302/rag-rank-diff/blob/main/java/README.zh-CN.md) 从 Spring AI 或 LangChain4j 导出文档排名，也可以从 Dify 或 RAGFlow 批量采集。离线报告能逐条展示同一篇文档的排名变化，也可以在 CI 中检查关键文档是否掉出前 K 名。
 
 在模拟示例里，平均 Recall@2 从 **0.33** 升到 **0.83**。展开 `backup` 就能看到重复命中如何把 `storage` 从第 1 名挤到第 3 名。
 
