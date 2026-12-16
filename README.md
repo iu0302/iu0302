@@ -20,6 +20,7 @@
 [![GitHub 贡献日历与公开统计](calendar.svg)](https://github.com/iu0302?tab=overview)
 
 <!-- activity -->
+- 2026-12-16　外部 PR · [langgenius/dify-sandbox #305](https://github.com/langgenius/dify-sandbox/pull/305) · 待审
 - 2026-12-16　发布 · [rag-rank-diff v0.1.0](https://github.com/iu0302/rag-rank-diff/releases/tag/v0.1.0)
 - 2026-12-16　[8df46f5](https://github.com/iu0302/rag-rank-diff/commit/8df46f5ecc2ec5f5d25c3ac0c156a1358fb6eab3) · Update checkout and setup-python to v7 for CI
 - 2026-12-16　[ceb7cdc](https://github.com/iu0302/rag-rank-diff/commit/ceb7cdc7f98af5f83b96d3af0259755f7c106c27) · Write UTF-8 from the installed CLI on Windows and verify the example &#8230;
