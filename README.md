@@ -4,6 +4,8 @@
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/python/python-original.svg" alt="Python" width="32" height="32" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/javascript/javascript-original.svg" alt="JavaScript" width="32" height="32" /> &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/html5/html5-original.svg" alt="HTML5" width="32" height="32" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" alt="Git" width="32" height="32" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="32" height="32" /> &nbsp;
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/markdown/markdown-original.svg" alt="Markdown" width="32" height="32" />
@@ -11,9 +13,9 @@
 
 ### 个人作品 · [rag-rank-diff](https://github.com/iu0302/rag-rank-diff)
 
-用三个 JSONL 文件离线对比两版检索结果。示例中，平均 Recall@2 从 **0.33** 升到 **0.83**，但备份问题丢失了一篇关键文档。工具会列出丢失的 ID，也可以让 CI 在这种情况下失败。
+用三个 JSONL 文件离线对比两版检索结果，生成交互式报告。示例里，平均 Recall@2 从 **0.33** 升到 **0.83**。展开 `backup` 就能看到重复命中如何把 `storage` 从第 1 名挤到第 3 名。这样的退化也可以在 CI 中自动拦截。
 
-[中文上手指南](https://github.com/iu0302/rag-rank-diff/blob/main/README.zh-CN.md)　/　[查看样例报告](https://github.com/iu0302/rag-rank-diff/blob/main/examples/report.md)　/　[测试记录](https://github.com/iu0302/rag-rank-diff/actions/workflows/ci.yml)
+**[在线体验报告 ↗](https://iu0302.github.io/rag-rank-diff/)**　/　[中文指南](https://github.com/iu0302/rag-rank-diff/blob/main/README.zh-CN.md)　/　[下载版本](https://github.com/iu0302/rag-rank-diff/releases/latest)　/　[测试记录](https://github.com/iu0302/rag-rank-diff/actions/workflows/ci.yml)
 
 ### 公开开发记录
 
