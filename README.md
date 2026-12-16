@@ -26,10 +26,10 @@
 [![GitHub 贡献日历与公开统计](calendar.svg)](https://github.com/iu0302?tab=overview)
 
 <!-- activity -->
-- 2026-12-16　发布 · [rag-rank-diff v0.3.0](https://github.com/iu0302/rag-rank-diff/releases/tag/v0.3.0)
+- 2026-12-16　发布 · [rag-rank-diff v0.4.0](https://github.com/iu0302/rag-rank-diff/releases/tag/v0.4.0)
+- 2026-12-16　[5dfad7d](https://github.com/iu0302/rag-rank-diff/commit/5dfad7de282233b5a918fca57aed695b24954ffb) · Export retrieval rankings from Spring AI and LangChain4j with opt-in &#8230;
 - 2026-12-16　[f530b43](https://github.com/iu0302/rag-rank-diff/commit/f530b432d3154f9d75a59c2f9808d245167f12e5) · Collect Dify and RAGFlow rankings and replay saved responses offline
 - 2026-12-16　[83a0573](https://github.com/iu0302/rag-rank-diff/commit/83a057382dcb0733538055b31026ec0e492f3a05) · Deploy the example from main to respect Pages branch protection
-- 2026-12-16　[b3f8e49](https://github.com/iu0302/rag-rank-diff/commit/b3f8e490b592dcb37fe02582ad77ab472e1ed7b4) · Add offline HTML reports with query filters and side-by-side rankings
 - 2026-12-16　外部 PR · [langgenius/dify-docs #1358](https://github.com/langgenius/dify-docs/pull/1358) · 待审
 - 2026-12-16　外部 PR · [langgenius/dify-sandbox #305](https://github.com/langgenius/dify-sandbox/pull/305) · 待审
 <!-- /activity -->
