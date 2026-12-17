@@ -1,6 +1,6 @@
 ![iu0302 · Retrieval evaluation and developer tools](cover.svg)
 
-我在做 RAG 检索评测工具，关心一个具体问题：换了检索策略后，哪些问题再也找不到原来的参考文档？
+ RAG 检索评测工具：换了检索策略后，哪些问题再也找不到原来的参考文档？
 
 <p>
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/java/java-original.svg" alt="Java" width="32" height="32" /> &nbsp;
