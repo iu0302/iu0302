@@ -21,13 +21,16 @@ QUERY = """
     issueCount
     nodes { ... on PullRequest { url number state updatedAt repository { nameWithOwner } } }
   }
-  project: repository(owner: "iu0302", name: "rag-rank-diff") {
+  project: repository(owner: "iu0302", name: "rag-rank-diff") { ...Project }
+  knowcheck: repository(owner: "iu0302", name: "knowcheck") { ...Project }
+}
+fragment Project on Repository {
+    name
     isPrivate
     latestRelease { url publishedAt tagName }
     defaultBranchRef { target { ... on Commit {
       history(first: 3) { nodes { url committedDate abbreviatedOid messageHeadline } }
     } } }
-  }
 }
 """
 
@@ -113,25 +116,29 @@ def activity(data):
                 f"外部 PR · [{name} #{pr['number']}]({pr['url']}) · {states[pr['state']]}",
             )
         )
-    project = data["project"]
-    if project and not project["isPrivate"]:
+    recent_prs = sorted(rows, reverse=True)[:2]
+    rows = []
+    for key in ("project", "knowcheck"):
+        project = data.get(key)
+        if not project or project["isPrivate"] or not project["defaultBranchRef"]:
+            continue
         release = project["latestRelease"]
         if release:
             rows.append(
                 (
                     release["publishedAt"],
-                    f"发布 · [rag-rank-diff {label(release['tagName'])}]({release['url']})",
+                    f"发布 · [{project['name']} {label(release['tagName'])}]({release['url']})",
                 )
             )
         for commit in project["defaultBranchRef"]["target"]["history"]["nodes"]:
             rows.append(
                 (
                     commit["committedDate"],
-                    f"[{commit['abbreviatedOid']}]({commit['url']}) · {label(commit['messageHeadline'])}",
+                    f"[{project['name']} {commit['abbreviatedOid']}]({commit['url']}) · {label(commit['messageHeadline'])}",
                 )
             )
     return "\n".join(
-        f"- {date[:10]}　{line}" for date, line in sorted(rows, reverse=True)[:6]
+        f"- {date[:10]}　{line}" for date, line in sorted(recent_prs + sorted(rows, reverse=True)[:6], reverse=True)
     )
 
 

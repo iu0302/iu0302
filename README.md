@@ -13,6 +13,14 @@
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/markdown/markdown-original.svg" alt="Markdown" width="32" height="32" />
 </p>
 
+### 个人作品 · [KnowCheck](https://github.com/iu0302/knowcheck)
+
+在知识库入库前，批量检查 PDF、Word、Markdown 和 TXT。用 Java 21 和 Spring Boot 在本机找出重复正文、解析异常和疑似截断的文本块，生成可离线查看的 HTML 报告。
+
+[打开示例报告 ↗](https://iu0302.github.io/knowcheck/)　/　[下载应用](https://github.com/iu0302/knowcheck/releases/latest)　/　[测试记录](https://github.com/iu0302/knowcheck/actions)
+
+在示例里点击「高度相似」，可以看到两份退货政策的字面相似度达到 **93.1%**，退款期限却相差 **8 天**。
+
 ### 个人作品 · [rag-rank-diff](https://github.com/iu0302/rag-rank-diff)
 
 用 [Java SDK](https://github.com/iu0302/rag-rank-diff/blob/main/java/README.zh-CN.md) 从 Spring AI 或 LangChain4j 导出文档排名，也可以从 Dify 或 RAGFlow 批量采集。离线报告能逐条展示同一篇文档的排名变化，也可以在 CI 中检查关键文档是否掉出前 K 名。
