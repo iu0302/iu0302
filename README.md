@@ -17,9 +17,9 @@
 
 用 [Java SDK](https://github.com/iu0302/rag-rank-diff/blob/main/java/README.zh-CN.md) 从 Spring AI 或 LangChain4j 导出文档排名，也可以从 Dify 或 RAGFlow 批量采集。离线报告能逐条展示同一篇文档的排名变化，也可以在 CI 中检查关键文档是否掉出前 K 名。
 
-在模拟示例里，平均 Recall@2 从 **0.33** 升到 **0.83**。展开 `backup` 就能看到重复命中如何把 `storage` 从第 1 名挤到第 3 名。
+在 [SciFact 公开基准](https://github.com/iu0302/rag-rank-diff/blob/main/benchmarks/README.md)上，用 SQLite FTS5 对 **5,183 篇文档、300 条查询**实测三种 BM25 配置。加入词干提取后，平均 Recall@10 从 **79.89%** 升至 **82.45%**，仍有 **8 条查询**丢失原有命中。打开逐条报告搜索 `873`，可以看到召回率不变时发生的文档替换。
 
-**[在线体验报告 ↗](https://iu0302.github.io/rag-rank-diff/)**　/　[中文指南](https://github.com/iu0302/rag-rank-diff/blob/main/README.zh-CN.md)　/　[下载版本](https://github.com/iu0302/rag-rank-diff/releases/latest)　/　[测试记录](https://github.com/iu0302/rag-rank-diff/actions/workflows/ci.yml)
+**[质量与耗时趋势 ↗](https://iu0302.github.io/rag-rank-diff/history.html)**　/　[逐条报告](https://iu0302.github.io/rag-rank-diff/scifact.html)　/　[中文指南](https://github.com/iu0302/rag-rank-diff/blob/main/README.zh-CN.md)　/　[下载版本](https://github.com/iu0302/rag-rank-diff/releases/latest)　/　[测试记录](https://github.com/iu0302/rag-rank-diff/actions/workflows/ci.yml)
 
 ### 公开开发记录
 
