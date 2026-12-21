@@ -17,9 +17,9 @@
 
 批量检查 PDF、Word、Markdown 和 TXT，找出重复正文、解析异常和疑似截断的文本块。选中的文件可加入本地 AI 知识库，使用 Spring AI 和 Ollama 生成向量，通过 Lucene 检索，回答时展示来源文件、原文和位置。
 
-[查看本地问答示例](https://github.com/iu0302/knowcheck/blob/main/docs/knowledge.png)　/　[体检报告 ↗](https://iu0302.github.io/knowcheck/)　/　[下载应用](https://github.com/iu0302/knowcheck/releases/latest)　/　[测试记录](https://github.com/iu0302/knowcheck/actions)
+[跨文档对照](https://github.com/iu0302/knowcheck/blob/main/docs/review.png)　/　[本地问答](https://github.com/iu0302/knowcheck/blob/main/docs/knowledge.png)　/　[体检报告 ↗](https://iu0302.github.io/knowcheck/)　/　[下载应用](https://github.com/iu0302/knowcheck/releases/latest)　/　[测试记录](https://github.com/iu0302/knowcheck/actions)
 
-在示例里点击「高度相似」，可以看到两份退货政策的字面相似度达到 **93.1%**，退款期限却相差 **8 天**。
+在跨文档对照示例里，写着 **7 天**和 **15 天**的两段退货规定，向量相似度比两段同义表述还高。KnowCheck 先找出相关片段，再标出数字和适用人群差异，供人工核对或交给本地模型复核。
 
 ### 个人作品 · [rag-rank-diff](https://github.com/iu0302/rag-rank-diff)
 
