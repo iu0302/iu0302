@@ -34,10 +34,10 @@
 [![GitHub 贡献日历与公开统计](calendar.svg)](https://github.com/iu0302?tab=overview)
 
 <!-- activity -->
-- 2026-12-20　发布 · [knowcheck v0.2.0](https://github.com/iu0302/knowcheck/releases/tag/v0.2.0)
+- 2026-12-21　发布 · [knowcheck v0.3.0](https://github.com/iu0302/knowcheck/releases/tag/v0.3.0)
+- 2026-12-21　[knowcheck 76dcd32](https://github.com/iu0302/knowcheck/commit/76dcd32c23da7d9e9778f25a8d1f5be37c8f65ad) · Review stored passages across documents with local AI and traceable e&#8230;
 - 2026-12-20　[knowcheck af52f6d](https://github.com/iu0302/knowcheck/commit/af52f6dc6a8abf78ad8f88b4c7fddb3673fea6ff) · Require a grounded citation field and exercise conditional answers wi&#8230;
 - 2026-12-20　[knowcheck eb871fc](https://github.com/iu0302/knowcheck/commit/eb871fc4fdeed8831c2142f5c0d70030063f86ed) · Add local RAG with Spring AI&#44; Ollama and a persistent Lucene vector i&#8230;
-- 2026-12-19　[knowcheck fbf0b02](https://github.com/iu0302/knowcheck/commit/fbf0b02c4a3464c4877e18f48efd8866c9499023) · Build KnowCheck for local document audits and offline reports
 - 2026-12-19　发布 · [rag-rank-diff v0.5.0](https://github.com/iu0302/rag-rank-diff/releases/tag/v0.5.0)
 - 2026-12-19　[rag-rank-diff 71db375](https://github.com/iu0302/rag-rank-diff/commit/71db3754d9ec3d57a2686023fa59bb35ca5e340d) · Track retrieval quality and latency across runs and publish a SciFact&#8230;
 - 2026-12-17　外部 PR · [langgenius/dify-sandbox #305](https://github.com/langgenius/dify-sandbox/pull/305) · 待审
