@@ -34,6 +34,7 @@
 [![GitHub 贡献日历与公开统计](calendar.svg)](https://github.com/iu0302?tab=overview)
 
 <!-- activity -->
+- 2026-12-28　外部 PR · [langgenius/dify-docs #1358](https://github.com/langgenius/dify-docs/pull/1358) · 已关闭
 - 2026-12-21　发布 · [knowcheck v0.3.0](https://github.com/iu0302/knowcheck/releases/tag/v0.3.0)
 - 2026-12-21　[knowcheck 76dcd32](https://github.com/iu0302/knowcheck/commit/76dcd32c23da7d9e9778f25a8d1f5be37c8f65ad) · Review stored passages across documents with local AI and traceable e&#8230;
 - 2026-12-20　[knowcheck af52f6d](https://github.com/iu0302/knowcheck/commit/af52f6dc6a8abf78ad8f88b4c7fddb3673fea6ff) · Require a grounded citation field and exercise conditional answers wi&#8230;
@@ -41,7 +42,6 @@
 - 2026-12-19　发布 · [rag-rank-diff v0.5.0](https://github.com/iu0302/rag-rank-diff/releases/tag/v0.5.0)
 - 2026-12-19　[rag-rank-diff 71db375](https://github.com/iu0302/rag-rank-diff/commit/71db3754d9ec3d57a2686023fa59bb35ca5e340d) · Track retrieval quality and latency across runs and publish a SciFact&#8230;
 - 2026-12-17　外部 PR · [langgenius/dify-sandbox #305](https://github.com/langgenius/dify-sandbox/pull/305) · 待审
-- 2026-12-16　外部 PR · [langgenius/dify-docs #1358](https://github.com/langgenius/dify-docs/pull/1358) · 待审
 <!-- /activity -->
 
 [外部 PR](https://github.com/pulls?q=is%3Apr+author%3Aiu0302+-user%3Aiu0302+is%3Apublic)　/　[主页更新记录](https://github.com/iu0302/iu0302/actions/workflows/profile.yml)
